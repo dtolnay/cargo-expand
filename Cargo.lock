@@ -193,7 +193,7 @@ checksum = "91f31660ea130ce1816a0025f078cc9805aa40e6d4bf9e6f464effaea7c4c6fc"
 
 [[package]]
 name = "cargo-expand"
-version = "1.0.130"
+version = "1.0.131"
 dependencies = [
  "bat",
  "cargo-subcommand-metadata",
