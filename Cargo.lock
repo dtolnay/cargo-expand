@@ -202,7 +202,7 @@ dependencies = [
  "console",
  "fs-err",
  "home",
- "prettyplease 0.3.0",
+ "prettyplease 0.3.1",
  "proc-macro2",
  "quote",
  "semver",
@@ -811,9 +811,9 @@ dependencies = [
 
 [[package]]
 name = "prettyplease"
-version = "0.3.0"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2bfe0f4c752e450fc2faf62654f1c134747922825d5b04ca717b8874f41a40c0"
+checksum = "8028fe432c062400a200c8de24e184a5ef286b7430d4405f5bbf99d03bb1d642"
 dependencies = [
  "proc-macro2",
  "syn 3.0.10",
